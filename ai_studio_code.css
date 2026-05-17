@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,400&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-arch-white: #FDFDFD;
+  --color-arch-black: #121212;
+  --color-arch-beige: #E5E1D8;
+  --color-arch-gray: #8E8E8E;
+}
+
+@layer base {
+  body {
+    @apply bg-arch-white text-arch-black font-sans selection:bg-arch-beige;
+  }
+}
+
+/* Custom Architectural Drawing Grid */
+.bg-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(18, 18, 18, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 18, 18, 0.03) 1px, transparent 1px);
+}
